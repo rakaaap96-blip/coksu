@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>COKSU COKLAT SUSU MASA DEPAN</title>
+  <meta name="description" content="COKSU: Coklat Susu dengan teknologi CryoMatrix™. Minuman dingin futuristik, creamy, robotic cold drink.">
+  <meta name="theme-color" content="#0A0A0F">
+  <meta property="og:title" content="COKSU – Robotic Cold Drink">
+  <meta property="og:description" content="Rasakan coklat susu dengan teknologi cryo-preservation. Suhu -5°C stabil.">
+  <meta property="og:image" content="assets/images/og-image.avif">
+  <meta property="og:url" content="https://coksu.com">
+
+<link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
+<link rel="manifest" href="assets/icons/site.webmanifest">
+  
+  <!-- Preconnect & font dengan display swap -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,700&family=Space+Grotesk:wght@400;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,700&family=Space+Grotesk:wght@400;700;800&display=swap" rel="stylesheet"></noscript>
+
+  <!-- CSS utama -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Critical inline untuk CLS (minimal) -->
+  <style>
+    /* FIX CLS: stabilisasi navbar dan reveal tanpa translate */
+    .navbar { min-height: 70px; }
+    .nav-container { min-height: 70px; }
+    .reveal {
+      opacity: 0;
+      transition: opacity 0.6s ease;
+      transform: none !important;
+    }
+    .reveal.active {
+      opacity: 1;
+    }
+    /* Fallback font size sama */
+    body, button, input, a {
+      line-height: 1.5;
+    }
+  </style>
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "COKSU Robotic Cold Drink",
+    "brand": { "@type": "Brand", "name": "COKSU" },
+    "offers": { "@type": "Offer", "price": "25000", "priceCurrency": "IDR" }
+  }
+  </script>
+</head>
+<body>
+
+<!-- LOADER (fixed) -->
+<div id="loader" class="robot-loader">
+  <div class="loader-container">
+    <div class="loader-grid-bg"></div>
+    <div class="loader-terminal">
+      <div class="terminal-header">
+        <span class="terminal-dot red"></span><span class="terminal-dot yellow"></span><span class="terminal-dot green"></span>
+        <span class="terminal-title">COKSU_boot.exe</span>
+      </div>
+      <div class="terminal-body">
+        <div class="terminal-line">> Initializing COKSU OS v2.0 ...</div>
+        <div class="terminal-line">> Loading neural interface <span class="loading-dots"></span></div>
+        <div class="terminal-line">> CryoMatrix™ module detected</div>
+        <div class="terminal-line">> Establishing secure link... <span class="blink">_</span></div>
+        <div class="boot-progress-container">
+          <div class="boot-progress-label">SYSTEM BOOT</div>
+          <div class="boot-bar"><div class="boot-progress-fill"></div></div>
+          <div class="boot-percent">0%</div>
+        </div>
+        <div class="terminal-line status-text" id="status-text">Ready to deploy.</div>
+      </div>
+    </div>
+    <div class="loader-logo">COKSU<span>_v2</span></div>
+  </div>
+</div>
+
+<div class="scroll-progress laser-line" role="presentation"></div>
+<div class="robot-cursor" aria-hidden="true"></div>
+<div class="robot-cursor-trail" aria-hidden="true"></div>
+
+<!-- NAVBAR -->
+<nav class="navbar" aria-label="Navigasi utama">
+  <div class="nav-container">
+    <div class="logo"><a href="#hero">COKSU<span>_v2</span></a></div>
+    <div class="nav-menu">
+      <button class="mobile-close" aria-label="Close menu">✕</button>
+      <ul class="nav-links" role="list">
+        <li><a href="#hero">[00]</a></li><li><a href="#brand-intro">[01]</a></li><li><a href="#product-showcase">[02]</a></li>
+        <li><a href="#ingredients">[03]</a></li><li><a href="#experience">[04]</a></li><li><a href="#testimonials">[05]</a></li>
+        <li><a href="#faq">[07]</a></li>
+      </ul>
+      <button class="nav-cta" data-wa>ORDER.now()</button>
+    </div>
+    <button class="hamburger" aria-label="Menu" aria-expanded="false"><i data-lucide="menu" aria-hidden="true"></i></button>
+  </div>
+</nav>
+
+<main>
+  <section id="hero" class="hero-section full-height">
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+    <div class="hero-content reveal">
+      <div class="hero-badge glitch" data-text=">> SYSTEM ONLINE">>> SYSTEM ONLINE</div>
+      <h1 class="hero-title"><span class="hero-line">COKSU</span><span class="hero-robot">COKLAT SUSU <span class="neon">MASA DEPAN</span></span></h1>
+      <p class="hero-desc">Cryo-preservation chocolate milk. <span class="typewriter">|_ Suhu -5°C stabil _|</span></p>
+      <div class="hero-buttons">
+        <button class="btn-primary mecha-btn" data-wa>▶ INITIATE ORDER <i data-lucide="message-circle" aria-hidden="true"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <section id="brand-intro" class="brand-intro full-height">
+    <div class="intro-container">
+      <div class="intro-text">
+        <div class="section-label">// SPEC SHEET //</div>
+        <h2>CYBER <span class="gradient-text">CREAM</span> PROTOCOL</h2>
+        <p class="intro-paragraph">COKSU mengintegrasikan teknologi <span class="highlight">CryoMatrix™</span> untuk mempertahankan tekstur creamy dan suhu optimal.</p>
+        <div class="intro-features">
+          <div class="feature"><i data-lucide="cpu"></i> AI Temperature Control</div>
+          <div class="feature"><i data-lucide="droplet"></i> Nano-emulsion texture</div>
+          <div class="feature"><i data-lucide="shield-check"></i> Zero preservatives</div>
+        </div>
+      </div>
+      <div class="intro-image">
+        <div class="glass-card robotic-card">
+          <img src="assets/images/coksu-about.avif" alt="COKSU Robotic Can" width="412" height="412" loading="eager" style="width:100%; height:auto; aspect-ratio:1/1">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="product-showcase" class="product-showcase full-height">
+    <div class="section-header"><div class="section-label">// DRONE DEPLOY //</div><h2>SELECT <span class="gradient-text">YOUR UNIT</span></h2></div>
+    <div class="product-grid">
+      <div class="product-card robotic-card reveal">
+        <div class="product-img"><img src="assets/images/coksu-origin.avif" alt="COKSU Origin" width="200" height="200" loading="lazy"></div>
+        <i data-lucide="cpu"></i><h3>COKSU ORIGIN</h3><p>Base neural network</p><div class="price">Rp 20.000</div><button class="btn-product" data-wa>BUY →</button>
+      </div>
+      <div class="product-card robotic-card reveal">
+        <div class="product-img"><img src="assets/images/coksu-hazel.avif" alt="COKSU Hazel" width="200" height="200" loading="lazy"></div>
+        <i data-lucide="zap"></i><h3>COKSU HAZEL</h3><p>Enhanced hazelnut core</p><div class="price">Rp 22.000</div><button class="btn-product" data-wa>BUY →</button>
+      </div>
+      <div class="product-card robotic-card reveal">
+        <div class="product-img"><img src="assets/images/coksu-strawberry.avif" alt="COKSU Strawberry" width="200" height="200" loading="lazy"></div>
+        <i data-lucide="sparkles"></i><h3>COKSU STRAWBERRY</h3><p>Quantum strawberry fusion</p><div class="price">Rp 25.000</div><button class="btn-product" data-wa>BUY →</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="ingredients" class="ingredients full-height">
+    <div class="ingredients-container"><h2>CORE <span class="gradient-text">COMPONENTS</span></h2>
+      <div class="ingredients-grid">
+        <div class="ingredient-item"><i data-lucide="droplets"></i><span>HIGH-END MILK</span><small>protein 4.5%</small></div>
+        <div class="ingredient-item"><i data-lucide="gem"></i><span>BELGIAN COCOA</span><small>100% pure</small></div>
+        <div class="ingredient-item"><i data-lucide="leaf"></i><span>PALM SUGAR</span><small>low glycemic</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="experience full-height">
+    <div class="exp-hologram" aria-hidden="true"></div>
+    <div class="exp-content reveal"><h2>IMMERSIVE <span class="gradient-text">COLD MATRIX</span></h2><p>Teknologi <span class="neon">CryoLock®</span> menjaga suhu -5°C hingga 4 jam tanpa perubahan rasa.</p>
+      <div class="exp-cards">
+        <div class="exp-card"><i data-lucide="thermometer-snowflake"></i><p class="exp-card-title">-5°C STABLE</p></div>
+        <div class="exp-card"><i data-lucide="microscope"></i><p class="exp-card-title">NANO BUBBLES</p></div>
+        <div class="exp-card"><i data-lucide="cpu"></i><p class="exp-card-title">AI FLAVOR</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonials" class="testimonials full-height">
+    <div class="section-header"><div class="section-label">// USER FEEDBACK //</div><h2><span class="gradient-text">VOICE</span> PROTOCOL</h2></div>
+    <div class="testimonial-grid">
+      <div class="testimonial-card reveal"><div class="stars">★★★★★</div><p>"Next level cold drink, rasa seperti minuman dari masa depan."</p><p class="testimonial-name">- SARAH_24</p></div>
+      <div class="testimonial-card reveal"><div class="stars">★★★★★</div><p>"Teksturnya creamy banget, dinginnya tahan lama."</p><p class="testimonial-name">- RAKA_28</p></div>
+      <div class="testimonial-card reveal"><div class="stars">★★★★½</div><p>"Desain kalengnya keren, cocok buat anak zaman now."</p><p class="testimonial-name">- MELI_22</p></div>
+    </div>
+  </section>
+
+  <section id="faq" class="faq full-height">
+    <div class="faq-container reveal"><h2 class="faq-heading">HELP <span class="gradient-text">DESK</span></h2>
+      <div class="faq-list">
+        <div class="faq-item"><div class="faq-question" role="button" tabindex="0">[Q01] Apakah COKSU mengandung pengawet? <i data-lucide="chevron-down"></i></div><div class="faq-answer">Negatif. 100% natural, teknologi pasteurisasi.</div></div>
+        <div class="faq-item"><div class="faq-question" role="button" tabindex="0">[Q02] Masa simpan? <i data-lucide="chevron-down"></i></div><div class="faq-answer">7 hari pada suhu 2-5°C.</div></div>
+        <div class="faq-item"><div class="faq-question" role="button" tabindex="0">[Q03] Bisa pesan dalam jumlah besar? <i data-lucide="chevron-down"></i></div><div class="faq-answer">Affirmative. Hubungi melalui WA untuk bulk order.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner full-height">
+    <div class="cta-content reveal"><h2>INITIATE <span class="gradient-text">ORDER</span> PROTOCOL</h2><p>Dapatkan diskon 15% untuk deployment pertama.</p><button class="btn-primary cta-wa mecha-btn" data-wa>ORDER VIA WA <i data-lucide="message-circle"></i></button></div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-brand"><h3>COKSU_v2</h3><p>© 2026 — Robotic Cold Drink Division</p></div>
+    <div class="footer-links"><a href="#hero">[00]</a><a href="#product-showcase">[02]</a><a href="#faq">[07]</a><a href="#" data-wa>CONTACT</a></div>
+    <div class="footer-social">
+      <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+      <a href="#" aria-label="WhatsApp" data-wa><i data-lucide="phone"></i></a>
+      <button class="scroll-top-btn" id="scrollToTopBtn" aria-label="Scroll to top"><i data-lucide="arrow-up"></i></button>
+    </div>
+  </div>
+  <div class="footer-bottom"><p>SYSTEM STATUS: <span class="online">● ONLINE</span></p></div>
+</footer>
+
+<a href="https://wa.me/6281234567890?text=Halo%20saya%20ingin%20order%20COKSU" class="float-wa" target="_blank" rel="noopener" aria-label="Chat via WhatsApp"><i data-lucide="message-circle"></i><span>CHAT</span></a>
+
+<script src="js/lucide.js" defer></script>
+<script src="main.js" defer></script>
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('/sw.js').catch(err => console.log('SW failed', err));
+  }
+</script>
+</body>
+</html>
