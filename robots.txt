@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://coksu.com/sitemap.xml
+Sitemap: https://coksu.vercel.app/sitemap.xml
